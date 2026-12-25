@@ -1,0 +1,27 @@
+# Game resources, payloads, and release archives
+*.pck
+*.exe
+*.dll
+*.ctex
+*.kpd
+*.bin
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ogg
+*.wav
+*.mp4
+*.ttf
+*.otf
+*.res
+*.tres
+*.scn
+
+# Internal work & scratch directories
+work/
+scratch/
+dist/
+__pycache__/
+*.pyc

@@ -1,0 +1,33 @@
+{
+  "format": "koreanpatch-windows-v2/manifest-v1",
+  "game_id": "murder-birch-tree-steam-22669308",
+  "patch_id": "murder-birch-tree-ko-22669308",
+  "requirements": [
+    {
+      "path": "version.txt",
+      "sha256": "68cfcec22b317578e3277e916d495a3d2a19cc5829444a75df30f2a986d384b1"
+    },
+    {
+      "path": "Murder at the Birch Tree Theater.exe",
+      "sha256": "0c8f5c2b8a0eb18aceb82ea345a8b59618170cd75480698d4b6571cab6bca465"
+    }
+  ],
+  "operations": [
+    {
+      "kind": "replace",
+      "path": "Murder at the Birch Tree Theater.pck",
+      "before_sha256": "fbc237e91540e7e28007ba64660eb2779cd7baee5cd14bc3591fc71b72373589",
+      "payload": "payload/0001.bin",
+      "payload_sha256": "6241d27b68ff282ecba8caebe3b3c7a58ab8c6fe4dfe847501de45adcf7fba78",
+      "after_sha256": "c461c2b5a37958726ea92791a386e877d2214716936a82203475359e2bd65f29",
+      "delta_format": "KPDIF001",
+      "result_size": 539326928
+    }
+  ],
+  "runtime_preconditions": {
+    "os": "Windows 11 / PowerShell 5.1"
+  },
+  "verification_scope": {
+    "note": "Full Korean localization (1,557 text units, 85 high-fidelity localized images, 5 metric-tuned OFL Korean fonts, BBCode-safe ClueRTLabel, natural Korean ParagraphAnswer order across Ch 0-9, 0% omission reread verified)"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format": "koreanpatch-windows-v2/spec-v1",
+  "game_id": "murder-birch-tree-steam-22669308",
+  "patch_id": "murder-birch-tree-ko-22669308",
+  "requirements": [
+    "version.txt",
+    "Murder at the Birch Tree Theater.exe"
+  ],
+  "operations": [
+    {
+      "kind": "replace",
+      "path": "Murder at the Birch Tree Theater.pck",
+      "payload": "game.kpd",
+      "delta_format": "KPDIF001",
+      "result_size": 539326928,
+      "after_sha256": "c461c2b5a37958726ea92791a386e877d2214716936a82203475359e2bd65f29"
+    }
+  ],
+  "runtime_preconditions": {
+    "os": "Windows 11 / PowerShell 5.1"
+  },
+  "verification_scope": {
+    "note": "Full Korean localization (1,557 text units, 85 high-fidelity localized images, 5 metric-tuned OFL Korean fonts, BBCode-safe ClueRTLabel, natural Korean ParagraphAnswer order across Ch 0-9, 0% omission reread verified)"
+  }
+}
